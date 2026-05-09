@@ -1,0 +1,20 @@
+[toolchain]
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.devnet]
+proofpass = "imhcxFpv6DuWMDpd6pYMgGG8B7o83xnymNEvKjKnGPs"
+
+[programs.localnet]
+proofpass = "imhcxFpv6DuWMDpd6pYMgGG8B7o83xnymNEvKjKnGPs"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "npx ts-node tests/proofpass.ts"
+
+[hooks]
